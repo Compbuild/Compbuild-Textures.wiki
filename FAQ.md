@@ -8,7 +8,7 @@ No, not yet at least. Compbuild Textures has been stuck on 1.14.4 for a very lon
 
 ## Does this work for Minecraft: Bedrock edition?
 
-Unfortunately not, we don't have plans to port from Java to Bedrock anytime soon. If we make a survival friendly version ever in the future, we might port that to Bedrock as well.
+Unfortunately not, we don't have plans to port from Java to Bedrock anytime soon. If we make a survival-friendly version ever in the future, we might port that to Bedrock as well.
 
 ## Will there be a survival-friendly version?
 
@@ -17,4 +17,12 @@ Yes, but not anytime soon. In the far future, we have plans to make one with all
 ## When is the next update coming?
 
 Our schedule for updates is usually after we've released two or more small hotfix updates.
+
+## Is this free?
+
+Of course! However, if you want to support Compbuild, you can by becoming a patron on our Patreon (https://patreon.com/compbuildredux). Becoming a patron allows you to receive early access releases of an upcoming update before it is released publicly.
+
+## Is this a mod? How does this work?
+
+No, Compbuild Textures is not a mod. OptiFine is the only thing that is required. The way our texture pack works is there are lots of modifications to existing Minecraft blocks such as coral and Redstone, since this is primarily creative mode use, we do not use those blocks. Some blocks have also been re-purposed for other blocks.
 
