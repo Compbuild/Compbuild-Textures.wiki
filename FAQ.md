@@ -26,3 +26,7 @@ Of course! However, if you want to support Compbuild, you can by becoming a patr
 
 No, Compbuild Textures is not a mod. OptiFine is the only thing that is required. The way our texture pack works is there are lots of modifications to existing Minecraft blocks such as coral and Redstone, since this is primarily creative mode use, we do not use those blocks. Some blocks have also been re-purposed for other blocks.
 
+## Is there support for 1.12.2/older versions?
+
+No, there is no need to add support for older versions. Due to the nature of Compbuild itself, we like to utilize the new features given in each single Minecraft update. However, when we update to 1.17, we will be releasing a version that is only compatible with 1.14.4-1.16.5.
+
