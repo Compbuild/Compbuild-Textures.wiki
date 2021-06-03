@@ -30,3 +30,7 @@ No, Compbuild Textures is not a mod. OptiFine is the only thing that is required
 
 No, there is no need to add support for older versions. Due to the nature of Compbuild itself, we like to utilize the new features given in each single Minecraft update. However, when we update to 1.17, we will be releasing a version that is only compatible with 1.14.4-1.16.5.
 
+## Is this a virus/bait?
+
+Absolutely no, all content shown in screenshots is genuine and the same results can be produced once used correctly. This is also not a virus, this will not harm your computer nor will it break any software. 
+
