@@ -11,3 +11,7 @@ You need to be using OptiFine, without it, it will crash your game. If this cont
 ## My leaves look bad!
 
 Set LEAVES to Fancy in OptiFine settings.
+
+## How do I mirror the birch trapdoors?
+
+Please follow this guide [here](https://i.imgur.com/jr9hJSj.mp4).
