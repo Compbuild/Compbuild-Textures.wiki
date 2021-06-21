@@ -2,7 +2,7 @@
 
 In the future, we will make a reference list on our website that showcases all the models and the corresponding block. Right now, the only way to view what assets are in the pack is on the Compbuild server. Type **/warp Pack** to get there.
 
-## Is there a version for 1.16.5?
+## Is there a version for the newer versions (1.15.x, 1.16.x, 1.17.x)?
 
 No, not yet at least. Compbuild Textures has been stuck on 1.14.4 for a very long time due to the biomes change, but we have decided to update to 1.17 later this year.
 
