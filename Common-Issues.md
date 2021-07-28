@@ -12,6 +12,10 @@ You need to be using OptiFine, without it, it will crash your game. If this cont
 
 Set LEAVES to Fancy in OptiFine settings.
 
+## Why is Polaroid stretched when I use it?
+
+Set your game to 694x630 resolution, Polaroid is best in this resolution.
+
 ## How do I mirror the birch trapdoors?
 
 Please follow this guide [here](https://i.imgur.com/jr9hJSj.mp4).
