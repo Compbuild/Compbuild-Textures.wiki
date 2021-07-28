@@ -2,6 +2,11 @@
 
 In the future, we will make a reference list on our website that showcases all the models and the corresponding block. Right now, the only way to view what assets are in the pack is on the Compbuild server. Type **/warp Pack** to get there.
 
+
+## Why won't Compbuild Textures version 4.0.4.4 or below will not receive support and updates?
+
+Because there is no reason to update older Minecraft versions. 4.0.4.4 only supports 1.14.4-1.16.5, 5.0 only supports 1.17. 1.17 and 1.14 are vastly different versions, this also goes with 4.0.4.4 and 5.0. Each version has its own content, but the newest usually has the most and best content.
+
 ## Is there a version for 1.17?
 
 No, not yet at least. Compbuild Textures has been stuck on 1.14.4 for a very long time due to the biomes change, but we have decided to update to 1.17 later this year.
@@ -30,7 +35,7 @@ No, Compbuild Textures is not a mod. OptiFine is the only thing that is required
 
 No, there is no need to add support for older versions. Due to the nature of Compbuild itself, we like to utilize the new features given in each single Minecraft update. However, when we update to 1.17, we will be releasing a version that is only compatible with 1.14.4-1.16.5.
 
-## Is this a virus/bait?
+## Is this a virus/malware?
 
 Absolutely no, all content shown in screenshots is genuine and the same results can be produced once used correctly. This is also not a virus, this will not harm your computer nor will it break any software. 
 
